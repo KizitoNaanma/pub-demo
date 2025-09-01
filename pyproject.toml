@@ -1,0 +1,48 @@
+[project]
+name = "slatepublisherserver"
+version = "0.1.0"
+description = ""
+authors = [{ name = "McEazy2700", email = "codeepoch@gmail.com" }]
+readme = "README.md"
+requires-python = ">=3.10,<4"
+dependencies = ["psycopg2-binary (>=2.9.10,<3.0.0)"]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[tool.pyright]
+include = ["src"]
+exclude = [
+  "**/node_modules",
+  "**/__pycache__",
+  "src/experimental",
+  "src/typestubs",
+]
+pythonVersion = "3.9"
+pythonPlatform = "Linux"
+
+reportAny = false
+reportUnknownVariableType = false
+reportUnknownMemberType = false
+reportImplicitOverride = false
+reportUnannotatedClassAttribute = false
+reportDeprecated = false
+reportIncompatibleVariableOverride = false
+reportUnsafeMultipleInheritance = false
+reportIncompatibleMethodOverride = false
+reportMissingTypeStubs = false
+reportUnknownParameterType = false
+reportUnknownLambdaType = false
+reportUnknownArgumentType = false
+reportInvalidCast = false
+reportUnreachable = false
+reportArgumentType = false
+reportAttributeAccessIssue = false
+reportMissingSuperCall = false
+reportMissingTypeArgument = false
+reportExplicitAny = false
+reportImportCycles = false
+reportOperatorIssue = false
+reportAssignmentType = false
